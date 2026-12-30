@@ -1,6 +1,5 @@
 node_modules/
 dist/
-.env
 data/
 *.db
 *.db-journal
@@ -11,3 +10,4 @@ yarn-debug.log*
 yarn-error.log*
 .DS_Store
 Thumbs.db
+config.bat
