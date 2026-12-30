@@ -1,5 +1,6 @@
 node_modules/
 dist/
+.env
 data/
 *.db
 *.db-journal
@@ -10,8 +11,3 @@ yarn-debug.log*
 yarn-error.log*
 .DS_Store
 Thumbs.db
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
-.gitignore
-config.bat
